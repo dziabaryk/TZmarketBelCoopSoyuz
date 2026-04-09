@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "127501566547",
+    "project_id": "tzmarketbelkoopsoyuz",
+    "storage_bucket": "tzmarketbelkoopsoyuz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:127501566547:android:fa5cd7939a96485f7e3ca6",
+        "android_client_info": {
+          "package_name": "com.dzianis.tzmarketbelcoopsoyuz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKl1TwvB3qY5MIZ8495MyKXOftPVj4U4A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

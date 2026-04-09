@@ -1,0 +1,96 @@
+[debug] [2026-04-06T12:48:08.794Z] [Firebase Plugin] Activating Firebase extension.
+[debug] [2026-04-06T12:48:09.310Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-04-06T12:48:09.318Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-06T12:48:09.349Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[error] [Firebase Plugin] requireAuth error: Could not load the default credentials. Browse to https://cloud.google.com/docs/authentication/getting-started for more information.
+[info] [Firebase Plugin] Starting Data Connect toolkit (version 3.3.1) on port 50001
+[debug] [2026-04-06T12:48:09.717Z] I0406 15:48:09.708810     896 control.go:100] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service 1923] UpdateResources(): done
+Main schema: sources: schema/schema.gql [1004B] 
+Connector "example": sources: 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0406 15:48:09.708810     896 control.go:100] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service 1923] UpdateResources(): done\nMain schema: sources: schema/schema.gql [1004B] \nConnector \"example\": sources: \n"}}
+[debug] [2026-04-06T12:48:09.719Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2026-04-06T12:48:09.719Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2026-04-06T12:48:09.719Z] Starting Data Connect Emulator with command {"binary":"/home/denis/.cache/firebase/emulators/dataconnect-emulator-3.3.1","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=/home/denis/AndroidStudioProjects/TZmarketBelCoopSoyuz/dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"/home/denis/.cache/firebase/emulators/dataconnect-emulator-3.3.1\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=/home/denis/AndroidStudioProjects/TZmarketBelCoopSoyuz/dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to dataconnect-debug.log"}}
+[debug] [2026-04-06T12:48:09.784Z] I0406 15:48:09.761408     906 load.go:31] Reloading schema and connectors...
+I0406 15:48:09.772148     906 control.go:100] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] UpdateResources(): done
+Main schema: sources: schema/schema.gql [1004B] 
+Connector "example": sources: 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0406 15:48:09.761408     906 load.go:31] Reloading schema and connectors...\nI0406 15:48:09.772148     906 control.go:100] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] UpdateResources(): done\nMain schema: sources: schema/schema.gql [1004B] \nConnector \"example\": sources: \n"}}
+[debug] [2026-04-06T12:48:09.786Z] E0406 15:48:09.785559     906 load.go:95] Errors generating SDK: [connector "example"]: invalid Data Connect Connector no query found in connector
+I0406 15:48:09.786635     906 collector.go:107] schema extensions wrote into "/home/denis/AndroidStudioProjects/TZmarketBelCoopSoyuz/dataconnect/.dataconnect/schema"
+Generated sources: main/input.gql [26025B] main/relation.gql [12515B] main/query.gql [4990B] main/mutation.gql [13385B] prelude.gql [80888B] main/implicit.gql [759B] 
+I0406 15:48:09.786695     906 load.go:109] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"E0406 15:48:09.785559     906 load.go:95] Errors generating SDK: [connector \"example\"]: invalid Data Connect Connector no query found in connector\nI0406 15:48:09.786635     906 collector.go:107] schema extensions wrote into \"/home/denis/AndroidStudioProjects/TZmarketBelCoopSoyuz/dataconnect/.dataconnect/schema\"\nGenerated sources: main/input.gql [26025B] main/relation.gql [12515B] main/query.gql [4990B] main/mutation.gql [13385B] prelude.gql [80888B] main/implicit.gql [759B] \nI0406 15:48:09.786695     906 load.go:109] Finished reloading\n"}}
+[debug] [2026-04-06T12:48:09.788Z] I0406 15:48:09.787585     906 dev.go:104] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0406 15:48:09.787585     906 dev.go:104] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[debug] [2026-04-06T12:48:19.970Z] I0406 15:48:19.970471     906 engine.go:209] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] ExecuteGraphqlRead query IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0406 15:48:19.970471     906 engine.go:209] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] ExecuteGraphqlRead query IntrospectionQuery: succeeded. \n"}}
+[debug] [2026-04-06T12:52:41.888Z] I0406 15:52:41.888723     906 engine.go:209] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] ExecuteGraphqlRead query IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0406 15:52:41.888723     906 engine.go:209] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] ExecuteGraphqlRead query IntrospectionQuery: succeeded. \n"}}
+[debug] [2026-04-06T12:53:31.047Z] I0406 15:53:31.047226     906 engine.go:209] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] ExecuteGraphqlRead query IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0406 15:53:31.047226     906 engine.go:209] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] ExecuteGraphqlRead query IntrospectionQuery: succeeded. \n"}}
+[debug] [2026-04-06T12:55:09.532Z] I0406 15:55:09.532521     906 engine.go:209] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] ExecuteGraphqlRead query IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0406 15:55:09.532521     906 engine.go:209] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] ExecuteGraphqlRead query IntrospectionQuery: succeeded. \n"}}
+[debug] [2026-04-06T12:55:20.599Z] I0406 15:55:20.599257     906 engine.go:209] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] ExecuteGraphqlRead query IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0406 15:55:20.599257     906 engine.go:209] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] ExecuteGraphqlRead query IntrospectionQuery: succeeded. \n"}}
+[debug] [2026-04-06T12:55:47.811Z] I0406 15:55:47.811621     906 engine.go:209] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] ExecuteGraphqlRead query IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0406 15:55:47.811621     906 engine.go:209] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service f3be] ExecuteGraphqlRead query IntrospectionQuery: succeeded. \n"}}
+[debug] [2026-04-06T13:03:40.660Z] [Firebase Plugin] Received emulators started notification. Running detection.
+[error] [Firebase Plugin] Failed to find GQL files: Error: ENOENT: no such file or directory, scandir ''
+[info] [Firebase Plugin] ExecuteGraphQL (https://firebasedataconnect.googleapis.com) request: {
+    "operationName": "SeedUnits",
+    "variables": {},
+    "query": "# Мутации для заполнения начальными данными\n# Выполнить их можно по очереди через VS Code (кнопка Run).\n\nmutation SeedUnits {\n  unit_insertMany(data: [\n    { name: \"шт\" },\n    { name: \"кг\" },\n    { name: \"г\" }\n  ]) \n}\n\nmutation SeedPacks {\n  pack_insertMany(data: [\n    { unitId: \"ВСТАВЬТЕ_СЮДА_ID_ЗАПИСИ_шт\", name: \"Хлеб\", type: 0, quant: 1 },\n    { unitId: \"ВСТАВЬТЕ_СЮДА_ID_ЗАПИСИ_кг\", name: \"Яблоки\", type: 1, quant: 1000 },\n    { unitId: \"ВСТАВЬТЕ_СЮДА_ID_ЗАПИСИ_кг\", name: \"Картофель\", type: 1, quant: 1000 }\n  ]) \n}\n\n# Аналогично напишите мутации для SeedPackPrices и SeedBarcodes.",
+    "extensions": {}
+}
+[debug] [2026-04-06T13:04:56.161Z] No OAuth tokens found
+[debug] [2026-04-06T13:04:56.161Z] No OAuth tokens found
+[debug] [2026-04-06T13:04:56.161Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[error] [Firebase Plugin] Failed to find GQL files: Error: ENOENT: no such file or directory, scandir ''
+[info] [Firebase Plugin] ExecuteGraphQL (https://firebasedataconnect.googleapis.com) request: {
+    "operationName": "SeedUnits",
+    "variables": {},
+    "query": "# Мутации для заполнения начальными данными\n# Выполнить их можно по очереди через VS Code (кнопка Run).\n\nmutation SeedUnits {\n  unit_insertMany(data: [\n    { name: \"шт\" },\n    { name: \"кг\" },\n    { name: \"г\" }\n  ]) \n}\n\nmutation SeedPacks {\n  pack_insertMany(data: [\n    { unitId: \"ВСТАВЬТЕ_СЮДА_ID_ЗАПИСИ_шт\", name: \"Хлеб\", type: 0, quant: 1 },\n    { unitId: \"ВСТАВЬТЕ_СЮДА_ID_ЗАПИСИ_кг\", name: \"Яблоки\", type: 1, quant: 1000 },\n    { unitId: \"ВСТАВЬТЕ_СЮДА_ID_ЗАПИСИ_кг\", name: \"Картофель\", type: 1, quant: 1000 }\n  ]) \n}\n\n# Аналогично напишите мутации для SeedPackPrices и SeedBarcodes.",
+    "extensions": {}
+}
+[debug] [2026-04-06T13:05:05.727Z] No OAuth tokens found
+[debug] [2026-04-06T13:05:05.728Z] No OAuth tokens found
+[debug] [2026-04-06T13:05:05.728Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[error] [Firebase Plugin] Failed to find GQL files: Error: ENOENT: no such file or directory, scandir ''
+[info] [Firebase Plugin] ExecuteGraphQL (https://firebasedataconnect.googleapis.com) request: {
+    "variables": {},
+    "query": "# This is a file for you to write an un-named mutation. \n# Only one un-named mutation is allowed per file.\nmutation {\n  barcode_insert(\n    data: {id: \"11111111222233334444555555555555\", packId: \"11111111222233334444555555555555\", body: \"\"}\n  )\n}",
+    "extensions": {}
+}
+[debug] [2026-04-06T13:05:10.465Z] No OAuth tokens found
+[debug] [2026-04-06T13:05:10.465Z] No OAuth tokens found
+[debug] [2026-04-06T13:05:10.466Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[error] [Firebase Plugin] Failed to find GQL files: Error: ENOENT: no such file or directory, scandir ''
+[info] [Firebase Plugin] ExecuteGraphQL (https://firebasedataconnect.googleapis.com) request: {
+    "variables": {},
+    "query": "# This is a file for you to write an un-named mutation. \n# Only one un-named mutation is allowed per file.\nmutation {\n  barcode_insert(\n    data: {id: \"11111111222233334444555555555555\", packId: \"11111111222233334444555555555555\", body: \"\"}\n  )\n}",
+    "extensions": {}
+}
+[debug] [2026-04-06T13:05:13.225Z] No OAuth tokens found
+[debug] [2026-04-06T13:05:13.225Z] No OAuth tokens found
+[debug] [2026-04-06T13:05:13.226Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[error] [Firebase Plugin] Failed to find GQL files: Error: ENOENT: no such file or directory, scandir ''
+[info] [Firebase Plugin] ExecuteGraphQL (https://firebasedataconnect.googleapis.com) request: {
+    "variables": {},
+    "query": "# This is a file for you to write an un-named mutation. \n# Only one un-named mutation is allowed per file.\nmutation {\n  barcode_insert(\n    data: {id: \"11111111222233334444555555555555\", packId: \"11111111222233334444555555555555\", body: \"\"}\n  )\n}",
+    "extensions": {
+        "impersonate": {
+            "authClaims": {
+                "email_verified": true,
+                "sub": "exampleUserId"
+            },
+            "includeDebugDetails": true
+        }
+    }
+}
+[debug] [2026-04-06T13:05:24.094Z] No OAuth tokens found
+[debug] [2026-04-06T13:05:24.095Z] No OAuth tokens found
+[debug] [2026-04-06T13:05:24.095Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[info] [Firebase Plugin] Stopping Data Connect toolkit
+[warn] ⚠  Data Connect Emulator has exited upon receiving signal: SIGINT 

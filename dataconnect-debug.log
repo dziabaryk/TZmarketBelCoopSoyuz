@@ -1,0 +1,28 @@
+I0406 16:03:34.986881   41934 load.go:31] Reloading schema and connectors...
+I0406 16:03:34.999577   41934 control.go:100] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service 2289] UpdateResources(): done
+Main schema: sources: schema/schema.gql [1004B] 
+Connector "example": sources: 
+E0406 16:03:35.010552   41934 load.go:95] Errors generating SDK: [connector "example"]: invalid Data Connect Connector no query found in connector
+I0406 16:03:35.012605   41934 collector.go:107] schema extensions wrote into "/home/denis/AndroidStudioProjects/TZmarketBelCoopSoyuz/dataconnect/.dataconnect/schema"
+Generated sources: main/implicit.gql [759B] main/input.gql [26025B] main/relation.gql [12515B] main/query.gql [4990B] main/mutation.gql [13385B] prelude.gql [80888B] 
+I0406 16:03:35.013678   41934 load.go:109] Finished reloading
+I0406 16:03:35.017068   41934 dev.go:104] Listening on address (HTTP + gRPC): 127.0.0.1:9399
+I0406 16:03:35.017769   41934 dev.go:104] Listening on address (HTTP + gRPC): [::1]:9399
+I0406 16:03:39.603388   41934 migrate.go:24] Running migration SQL:
+Step 1: CREATE EXTENSION IF NOT EXISTS "uuid-ossp"
+Step 2: CREATE TABLE "public"."Unit" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "name" character varying(50) NOT NULL, PRIMARY KEY ("id"))
+Step 3: CREATE TABLE "public"."Pack" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "unit_id" uuid NOT NULL, "name" character varying(50) NOT NULL, "quant" integer NOT NULL, "type" integer NOT NULL, PRIMARY KEY ("id"), CONSTRAINT "Pack_unit_id_fkey" FOREIGN KEY ("unit_id") REFERENCES "public"."Unit" ("id") ON DELETE CASCADE)
+Step 4: CREATE INDEX "Pack_unitId_idx" ON "public"."Pack" ("unit_id")
+Step 5: CREATE TABLE "public"."Barcode" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "pack_id" uuid NOT NULL, "body" character varying(30) NOT NULL, PRIMARY KEY ("id"), CONSTRAINT "Barcode_pack_id_fkey" FOREIGN KEY ("pack_id") REFERENCES "public"."Pack" ("id") ON DELETE CASCADE)
+Step 6: CREATE INDEX "Barcode_packId_idx" ON "public"."Barcode" ("pack_id")
+Step 7: CREATE TABLE "public"."PackPrice" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "pack_id" uuid NOT NULL, "bonus" integer NOT NULL, "price" integer NOT NULL, PRIMARY KEY ("id"), CONSTRAINT "PackPrice_pack_id_fkey" FOREIGN KEY ("pack_id") REFERENCES "public"."Pack" ("id") ON DELETE CASCADE)
+Step 8: CREATE INDEX "PackPrice_packId_idx" ON "public"."PackPrice" ("pack_id")
+I0406 16:03:40.630014   41934 control.go:100] [projects/emulator/locations/emulator/services/tzmarketbelkoopsoyuz-service 2b08] UpdateResources(): done
+Main schema: sources: schema/schema.gql [1004B] 
+Connector "example": sources: 
+I0406 16:03:40.635222   41934 configure_emulator.go:21] ConfigureEmulator successed
+Request: service_id: "tzmarketbelkoopsoyuz-service"
+connection_string: "postgres://127.0.0.1:5432/tzmarketbelkoopsoyuz-database?sslmode=disable"
+database: "tzmarketbelkoopsoyuz-database"
+
+Response: 
